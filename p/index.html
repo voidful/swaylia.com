@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <!-- The post is in the address after "#", which browsers keep to themselves:
+         this page never learns it on the server, so there is nothing to index
+         and no analytics here. -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self'; base-uri 'none'; form-action 'none'" />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="robots" content="noindex, follow" />
+    <meta name="theme-color" content="#e2d9c5" />
+    <title>語漪 Swaylia</title>
+    <meta name="description" content="一張用語漪做的作品。A post made with Swaylia." />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="語漪 Swaylia" />
+    <meta property="og:title" content="有人用語漪分享了一句話給你" />
+    <meta property="og:description" content="點開就會動，不用安裝。A moving post made with Swaylia." />
+    <meta property="og:image" content="https://swaylia.com/p/card.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/p/icon.png" />
+    <script src="/p/banner.js"></script>
+    <script type="module" crossorigin src="/p/assets/index-Bnb3rl1N.js"></script>
+    <link rel="stylesheet" crossorigin href="/p/assets/index-Uout-xkz.css">
+  </head>
+  <body data-state="loading">
+    <header><a id="home" href="https://swaylia.com/"><img src="/p/icon.png" alt="" width="26" height="26" /><span>語漪 Swaylia</span></a></header>
+    <main id="stage">
+      <button id="poster" type="button"></button>
+      <span id="paused" aria-hidden="true"><svg viewBox="0 0 24 24" width="30" height="30" fill="currentColor"><path d="M8 5.2v13.6a.8.8 0 0 0 1.2.7l10.6-6.8a.8.8 0 0 0 0-1.4L9.2 4.5A.8.8 0 0 0 8 5.2z" /></svg></span>
+      <p id="broken" data-t="broken"></p>
+      <div id="words"></div>
+    </main>
+    <footer>
+      <a id="make" class="action" href="https://apps.apple.com/app/id6818956919" data-t="make"></a>
+      <button id="share" class="action round" type="button"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3.5m0 0L8 7.4m4-3.9 4 3.9M6.5 11H6a2 2 0 0 0-2 2v5.5a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V13a2 2 0 0 0-2-2h-.5" /></svg></button>
+      <span id="toast" role="status"></span>
+    </footer>
+  </body>
+</html>
