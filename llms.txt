@@ -1,0 +1,503 @@
+# Swaylia (語漪)
+
+> Drop in a quote, a sentence or a photo and Swaylia lays out a post or Story that looks designer-made, still or animated. Export PNG, GIF or MP4. Free for iPhone and iPad.
+
+Swaylia is an iPhone and iPad app (iOS 17 or later), free to download with an optional Pro subscription. Its Chinese name is 語漪 (Yǔ Yī). The interface is available in 46 languages. It runs on the device: there is no account and nothing is uploaded.
+
+- [App Store](https://apps.apple.com/app/id6818956919): download, current price and version
+- [Website in English](https://swaylia.com/en/)
+- [正體中文網站](https://swaylia.com/)
+- [The wall](https://swaylia.com/en/wall/): 158 public-domain lines of poetry and prose set as postcards, each with a translation, its author and a checked source
+- [作品牆](https://swaylia.com/wall/)：同一面牆的正體中文版
+- [Posts made with Swaylia](https://swaylia.com/en/posts/): exported straight from the app
+- [Support](https://swaylia.com/support/)
+- [Privacy policy](https://swaylia.com/privacy/)
+
+## About Swaylia
+
+Swaylia turns your photos and words into beautiful posts — automatically. Pick a size, drop in a photo, a line of text or a quote, and Swaylia arranges the type, spacing and decoration around your main element. Not quite right? Swipe through more layouts or tap Shuffle.
+
+- Auto layout: your main element always reads first; supporting elements move out of its way and never overlap
+- A million combinations: 12 style families and 67 design DNAs, every layout checked for legibility
+- Four social sizes: 4:5 post for Instagram and Threads, 3:4 tall post that fits the profile grid uncropped, 9:16 story, 1:1 square
+- Carousels: long text split into easy-to-read slides, one photo per slide, saved to Photos in order
+- Remove Background, My Style, your own fonts, and a Daily Quote widget
+- Fine-tune anything: drag, resize, rotate, snap to guides, filters, fonts, shadows and motion
+- 811 searchable quotes — mostly Chinese, plus English and Japanese — that become your headline in one tap
+- Projects save automatically on your device — come back to edit, duplicate or rename
+- No account needed; nothing you make is uploaded to our servers
+- Available in 40+ languages, including English, 繁體中文, 简体中文, 日本語, 한국어, Español, Français, Deutsch, العربية and हिन्दी
+
+### Swaylia Pro
+
+- All 12 style families, 67 design DNAs and every template
+- Motion Layouts: every layout with a matching text effect, flowing background and flair
+- Motion effects with GIF and MP4 export (88 kinetic text effects and title animations, 15 light effects)
+- 76 flowing backgrounds
+- 12 animated decorations that draw themselves, including your own SVG line art
+- Video as the main element, plus soundtracks
+- 2160 px high-resolution export
+- Carousels of up to 20 slides
+- No watermark
+
+The free plan includes unlimited projects, 3 style families and 4 static backgrounds, and exports 1080 px images with a small watermark. Motion effects and flowing backgrounds marked PRO can be previewed in the editor.
+
+Subscription: Swaylia Pro is an auto-renewable subscription billed every 6 months (NT$90 in Taiwan; the App Store shows the price for your region). New subscribers get a 3-day free trial. Payment is charged to your Apple Account at confirmation of purchase (or when the trial ends). The subscription renews automatically unless auto-renew is turned off at least 24 hours before the end of the current period. Manage or cancel anytime in Settings › Apple Account › Subscriptions. A yearly plan is also available (NT$150 in Taiwan), renewing every year with the same free trial and terms.
+
+### What is Swaylia?
+
+Swaylia turns your photos and words into beautiful posts — automatically. Pick a size, drop in a photo, a line of text or a quote, and Swaylia arranges the type, spacing and decoration around your main element. Not quite right? Swipe through more layouts or tap Shuffle.
+
+### Is Swaylia free?
+
+The free plan includes unlimited projects, 3 style families and 4 static backgrounds, and exports 1080 px images with a small watermark. Motion effects and flowing backgrounds marked PRO can be previewed in the editor.
+
+### How do I turn a sentence into an animated post?
+
+Type or paste your text, pick an effect under Motion, then export a GIF or MP4. Animations are seamless 3-second loops, made for Stories and Reels.
+
+### Which sizes and formats does it export?
+
+4:5, 3:4, 1:1 and 9:16, as PNG images, GIFs or MP4 videos.
+
+### Are my photos and words uploaded?
+
+Swaylia has no account system and uses no advertising or tracking SDKs. Your projects, photos, videos, and audio are processed and stored only on your device and are never uploaded to our servers.
+
+## 關於語漪
+
+語漪把你的素材自動排成好看的分享貼文。選好尺寸，放進照片、一句話或名言，版面、字級、留白與裝飾就會依「主角」自動配置。不喜歡？左右滑動預覽更多版型，或按一下「換一版」。
+
+- 自動排版：主角永遠最清楚，配角素材自動避開，不重疊、不被遮住
+- 百萬種組合：12 大風格、67 組設計 DNA，每一版都通過可讀性檢查
+- 四種社群尺寸：IG／Threads 貼文 4:5、IG 個人頁不裁切的直式 3:4、限時動態 9:16、方形 1:1
+- 多頁輪播：長文自動拆成好讀的幾頁，照片一頁一張，整組依順序存進相簿
+- 一鍵去背、我的風格、匯入字體，還有每天換一句的金句小工具
+- 細節隨你調：拖曳、縮放、旋轉、磁吸對齊、濾鏡、字體、光影與動態效果
+- 811 句名言金句可搜尋，一鍵變成文字主角
+- 作品自動儲存在裝置上，隨時回來修改、複製或改名
+- 不需要帳號，素材在你的裝置上處理，不會上傳到我們的伺服器
+- 支援 40 多種語言，包括繁體中文、English、简体中文、日本語、한국어、Español、Français、Deutsch、العربية、हिन्दी
+
+### 語漪 Pro
+
+- 全部 12 大風格、67 組設計 DNA 與全部範例
+- 動態版型：每個版型都配好文字特效、流動背景與光效
+- 動態效果與 GIF／MP4 輸出（88 種動態文字與片頭字卡、15 種光效）
+- 76 種流動背景
+- 12 款動態裝飾：會自己畫出來的線稿貼紙，可匯入自己的 SVG 線稿
+- 影片主角與配樂
+- 2160 px 高解析輸出
+- 最多 20 張的多頁輪播
+- 無浮水印
+
+免費方案可無限建立作品，使用 3 大風格、4 種靜態背景，並輸出含小浮水印的 1080 px 圖片。標示 PRO 的動態效果與流動背景都能先在編輯器裡預覽。
+
+訂閱說明：語漪 Pro 為每 6 個月自動續訂的訂閱（台灣 NT$90，其他地區以 App Store 顯示價格為準），新用戶可免費試用 3 天。付款會在確認購買（試用則在試用結束時）向 Apple 帳號收取；除非在目前期間結束前至少 24 小時關閉自動續訂，否則訂閱會自動續訂。可隨時在「設定 › Apple 帳號 › 訂閱項目」管理或取消。也提供每年自動續訂的年繳方案（台灣 NT$150），試用與續訂規則相同。
+
+### 語漪是什麼？
+
+語漪把你的素材自動排成好看的分享貼文。選好尺寸，放進照片、一句話或名言，版面、字級、留白與裝飾就會依「主角」自動配置。不喜歡？左右滑動預覽更多版型，或按一下「換一版」。
+
+### 可以免費使用嗎？
+
+免費方案可無限建立作品，使用 3 大風格、4 種靜態背景，並輸出含小浮水印的 1080 px 圖片。標示 PRO 的動態效果與流動背景都能先在編輯器裡預覽。
+
+### 怎麼把一句話做成會動的圖？
+
+輸入或貼上文字，在「動態」裡選一個效果，再輸出成 GIF 或 MP4。動畫是 3 秒的無縫循環，適合限時動態和 Reels。
+
+### 支援哪些尺寸和格式？
+
+尺寸有 4:5、3:4、1:1 和 9:16，可以輸出 PNG 圖片、GIF 或 MP4 影片。
+
+### 我的照片和文字會被上傳嗎？
+
+語漪沒有帳號系統，也不使用廣告或追蹤 SDK。你的作品、照片、影片與聲音只在裝置上處理與儲存，不會上傳到我們的伺服器。
+
+## Postcards
+
+Translations and notes are Swaylia's own. Each page links the published text the line was checked against.
+
+- [“I wandered lonely as a cloud that floats on high o’er vales and hills” William Wordsworth, I Wandered Lonely as a Cloud](https://swaylia.com/en/wall/lonely-as-a-cloud/)
+- [“The bright moon rises over the sea; at the far ends of the world we share this moment.” Zhang Jiuling, Looking at the Moon and Longing for One Far Away](https://swaylia.com/en/wall/moon-over-the-sea/): 海上生明月，天涯共此時。
+- [“Tyger Tyger, burning bright, in the forests of the night” William Blake, The Tyger](https://swaylia.com/en/wall/tyger-tyger/)
+- [“The old pond; a frog jumps in, the sound of water.” Matsuo Bashō, Kawazu Awase (Frog Contest)](https://swaylia.com/en/wall/the-old-pond/): 古池や蛙飛びこむ水の音
+- [“‘Hope’ is the thing with feathers that perches in the soul” Emily Dickinson, Poems, Second Series](https://swaylia.com/en/wall/hope-with-feathers/)
+- [“Lotus leaves reach the sky in endless green; in the sunlight the flowers are a red all their own.” Yang Wanli, Leaving Jingci Temple at Dawn](https://swaylia.com/en/wall/lotus-to-the-sky/): 接天蓮葉無窮碧，映日荷花別樣紅。
+- [“If you shed tears when you miss the sun, you also miss the stars.” Rabindranath Tagore, Stray Birds, 6](https://swaylia.com/en/wall/you-also-miss-the-stars/)
+- [“May we all live long, and share this lovely moon though a thousand miles apart.” Su Shi, Prelude to the Water Melody](https://swaylia.com/en/wall/share-the-moon/): 但願人長久，千里共嬋娟。
+- [“The love that moves the sun and the other stars.” Dante Alighieri, The Divine Comedy: Paradiso](https://swaylia.com/en/wall/love-that-moves-the-sun/): L’amor che move il sole e l’altre stelle
+- [“I stop the carriage because I love the maple woods at dusk; frosted leaves are redder than spring flowers.” Du Mu, Mountain Walk](https://swaylia.com/en/wall/maple-evening/): 停車坐愛楓林晚，霜葉紅於二月花。
+- [“Shall I compare thee to a summer’s day? Thou art more lovely and more temperate” William Shakespeare, Sonnet 18](https://swaylia.com/en/wall/a-summers-day/)
+- [“The snow melts, and the village is flooded with children.” Kobayashi Issa, Seventh Diary](https://swaylia.com/en/wall/a-village-full-of-children/): 雪とけて村一ぱいの子ども哉
+- [“I look up at the bright moon; I look down and think of home.” Li Bai, Thoughts on a Quiet Night](https://swaylia.com/en/wall/quiet-night/): 舉頭望明月，低頭思故鄉。
+- [“The reeds are grey and thick, white dew has turned to frost. The one I think of is somewhere across the water.” The Book of Songs, Airs of Qin: Reeds](https://swaylia.com/en/wall/across-the-water/): 蒹葭蒼蒼，白露為霜。所謂伊人，在水一方。
+- [“A wild sea, and stretching to Sado Island the River of Heaven.” Matsuo Bashō, The Narrow Road to the Deep North](https://swaylia.com/en/wall/river-of-heaven/): 荒海や佐渡によこたふ天河
+- [“Spring tide and rain come fast at dusk; no one at the ferry, and the boat swings by itself.” Wei Yingwu, West Brook at Chuzhou](https://swaylia.com/en/wall/boat-on-its-own/): 春潮帶雨晚來急，野渡無人舟自橫。
+- [“The flowers of the moss are small as grains of rice, and still they open like peonies.” Yuan Mei, Moss](https://swaylia.com/en/wall/moss-blooms-too/): 苔花如米小，也學牡丹開。
+- [“Let night come, let the hour ring; the days go by and I remain.” Guillaume Apollinaire, Le Pont Mirabeau](https://swaylia.com/en/wall/the-days-go-i-remain/): Vienne la nuit sonne l’heure, les jours s’en vont je demeure
+- [“Having once seen the great sea, no other water is water; beyond Mount Wu, no cloud is a cloud.” Yuan Zhen, Thoughts on Parting](https://swaylia.com/en/wall/once-seen-the-sea/): 曾經滄海難為水，除卻巫山不是雲。
+- [“From the start there is not a single thing; where could dust alight?” Huineng, The Platform Sutra](https://swaylia.com/en/wall/nothing-from-the-start/): 本來無一物，何處惹塵埃。
+- [“On the vast desert one plume of smoke stands straight; over the long river the setting sun is round.” Wang Wei, On a Mission to the Frontier](https://swaylia.com/en/wall/smoke-and-sun/): 大漠孤煙直，長河落日圓。
+- [“To see a thousand miles further, climb one more storey.” Wang Zhihuan, Climbing Stork Tower](https://swaylia.com/en/wall/one-more-storey/): 欲窮千里目，更上一層樓。
+- [“Let life be beautiful like summer flowers and death like autumn leaves.” Rabindranath Tagore, Stray Birds, 82](https://swaylia.com/en/wall/summer-flowers-autumn-leaves/)
+- [“Withered vines, old trees, crows at dusk; a small bridge, running water, someone’s home.” Ma Zhiyuan, Sky-Clear Sand: Autumn Thoughts](https://swaylia.com/en/wall/withered-vines/): 枯藤老樹昏鴉，小橋流水人家。
+- [“The highest good is like water. Water helps all things and does not contend.” Laozi, Tao Te Ching, Chapter 8](https://swaylia.com/en/wall/like-water/): 上善若水。水善利萬物而不爭。
+- [“I cannot make out the true face of Mount Lu, only because I am standing in it.” Su Shi, Written on the Wall of West Forest Temple](https://swaylia.com/en/wall/true-face-of-mount-lu/): 不識廬山真面目，只緣身在此山中。
+- [“If life could stay as it was when we first met, why would the autumn wind grieve for the painted fan?” Nalan Xingde, Magnolia Song: In the Old Style, a Parting](https://swaylia.com/en/wall/as-when-we-first-met/): 人生若只如初見，何事秋風悲畫扇。
+- [“A thing of beauty is a joy for ever” John Keats, Endymion](https://swaylia.com/en/wall/a-joy-for-ever/)
+- [“Two golden orioles sing in the green willows; a line of white egrets climbs the blue sky.” Du Fu, Quatrain](https://swaylia.com/en/wall/siskins-and-egrets/): 兩個黃鸝鳴翠柳，一行白鷺上青天。
+- [“What this world can least hold on to is the young face leaving the mirror, the flower leaving the tree.” Wang Guowei, Butterflies in Love with Flowers](https://swaylia.com/en/wall/what-will-not-stay/): 最是人間留不住，朱顏辭鏡花辭樹。
+- [“From tonight the dew turns white; the moon is brightest over home.” Du Fu, Remembering My Brothers on a Moonlit Night](https://swaylia.com/en/wall/moon-of-home/): 露從今夜白，月是故鄉明。
+- [“Did this feeling have to wait to become a memory? Even then it was already a blur.” Li Shangyin, The Patterned Zither](https://swaylia.com/en/wall/even-then-a-blur/): 此情可待成追憶，只是當時已惘然。
+- [“How sad it is, the lifeless sand; I grip it and it runs, rustling, out between my fingers.” Ishikawa Takuboku, A Handful of Sand](https://swaylia.com/en/wall/sand-through-fingers/): いのちなき砂のかなしさよさらさらと握れば指のあひだより落つ
+- [“At sunrise the river flowers are redder than fire; in spring the river is green as indigo leaves.” Bai Juyi, Remembering the South](https://swaylia.com/en/wall/redder-than-fire/): 日出江花紅勝火，春來江水綠如藍。
+- [“Have you not seen the Yellow River come down from the sky, rushing to the sea, never to return?” Li Bai, Bring In the Wine](https://swaylia.com/en/wall/river-from-the-sky/): 君不見黃河之水天上來，奔流到海不復回。
+- [“Pluck the day, and trust as little as you can in tomorrow.” Horace, Odes, Book 1, 11](https://swaylia.com/en/wall/carpe-diem/): Carpe diem, quam minimum credula postero.
+- [“If two hearts are to last, why must it be every morning and every night?” Qin Guan, Immortals at the Magpie Bridge](https://swaylia.com/en/wall/magpie-bridge/): 兩情若是久長時，又豈在朝朝暮暮。
+- [“How is it that the pond is so clear? Because living water keeps coming from its source.” Zhu Xi, Thoughts on Reading](https://swaylia.com/en/wall/living-water/): 問渠那得清如許？為有源頭活水來。
+- [“Hills on hills, streams on streams, and surely no way on; then dark willows, bright flowers, and one more village.” Lu You, A Visit to the Village West of the Hills](https://swaylia.com/en/wall/one-more-village/): 山重水複疑無路，柳暗花明又一村。
+- [“Heaven moves with constant strength; so one of character strives without rest.” The Book of Changes, The Creative: Commentary on the Image](https://swaylia.com/en/wall/heaven-keeps-moving/): 天行健，君子以自強不息。
+- [“Water, water, every where, nor any drop to drink.” Samuel Taylor Coleridge, The Rime of the Ancient Mariner](https://swaylia.com/en/wall/water-water-every-where/)
+- [“A dog barks at the brushwood gate; someone is coming home through the snow at night.” Liu Changqing, Caught by Snow on Hibiscus Mountain](https://swaylia.com/en/wall/home-through-the-snow/): 柴門聞犬吠，風雪夜歸人。
+- [“You are not a fish. How do you know what fish enjoy?” Zhuangzi, Autumn Floods](https://swaylia.com/en/wall/the-joy-of-fish/): 子非魚，安知魚之樂？
+- [“The gibbons on both banks have not stopped calling, and my light boat is past ten thousand mountains.” Li Bai, Leaving White Emperor City at Dawn](https://swaylia.com/en/wall/past-ten-thousand-mountains/): 兩岸猿聲啼不住，輕舟已過萬重山。
+- [“A time will come to ride the long wind and break the waves; I will hoist my cloud-white sail and cross the sea.” Li Bai, Hard Is the Road](https://swaylia.com/en/wall/ride-the-wind/): 長風破浪會有時，直掛雲帆濟滄海。
+- [“I am no bird; and no net ensnares me” Charlotte Brontë, Jane Eyre](https://swaylia.com/en/wall/i-am-no-bird/)
+- [“In the scent of rice flowers they talk of a good harvest, to a whole field of frogs.” Xin Qiji, Moon over the West River: Night Walk on the Huangsha Road](https://swaylia.com/en/wall/frogs-foretell/): 稻花香裡說豐年，聽取蛙聲一片。
+- [“I look back at where the wind and rain had been, and go on home. No wind, no rain, no sunshine either.” Su Shi, Calming the Waves](https://swaylia.com/en/wall/neither-rain-nor-shine/): 回首向來蕭瑟處，歸去，也無風雨也無晴。
+- [“Birds sleep in the trees by the pond; a monk knocks at a gate in the moonlight.” Jia Dao, Written at Li Ning’s Hermitage](https://swaylia.com/en/wall/knock-at-the-gate/): 鳥宿池邊樹，僧敲月下門。
+- [“Peach Blossom Pool is a thousand feet deep, and still not as deep as Wang Lun’s goodbye.” Li Bai, For Wang Lun](https://swaylia.com/en/wall/deep-as-the-pool/): 桃花潭水深千尺，不及汪倫送我情。
+- [“The course of true love never did run smooth” William Shakespeare, A Midsummer Night’s Dream](https://swaylia.com/en/wall/true-love-never-ran-smooth/)
+- [“A garden full of spring cannot be shut in; one sprig of red apricot reaches over the wall.” Ye Shaoweng, A Garden Visit with No One Home](https://swaylia.com/en/wall/over-the-wall/): 春色滿園關不住，一枝紅杏出牆來。
+- [“Time slips away and leaves us behind; the cherries have turned red, the plantains green.” Jiang Jie, A Sprig of Plum: Passing Wujiang by Boat](https://swaylia.com/en/wall/cherries-and-bananas/): 流光容易把人拋，紅了櫻桃，綠了芭蕉。
+- [“Moonlight falls between the pines; a clear spring runs over the stones.” Wang Wei, Autumn Evening in the Mountains](https://swaylia.com/en/wall/moon-in-the-pines/): 明月松間照，清泉石上流。
+- [“My belt grows looser and I have no regrets; for her I would gladly waste away.” Liu Yong, Butterflies in Love with Flowers](https://swaylia.com/en/wall/loose-belt/): 衣帶漸寬終不悔，為伊消得人憔悴。
+- [“The spring sea, all day long, rising and falling, rising and falling.” Yosa Buson, Collected Haiku of Buson](https://swaylia.com/en/wall/spring-sea/): 春の海終日のたりのたり哉
+- [“Asleep in spring I missed the dawn; everywhere I hear birds singing.” Meng Haoran, Spring Dawn](https://swaylia.com/en/wall/spring-dawn/): 春眠不覺曉，處處聞啼鳥。
+- [“Fallen petals are not without feeling; turned to spring mud, they nourish the flowers.” Gong Zizhen, Miscellaneous Poems of 1839](https://swaylia.com/en/wall/spring-mud/): 落紅不是無情物，化作春泥更護花。
+- [“Over all the hilltops there is peace.” Johann Wolfgang von Goethe, Wandrers Nachtlied II](https://swaylia.com/en/wall/over-all-the-hilltops/): Über allen Gipfeln ist Ruh
+- [“Without the bright wings of the phoenix to fly side by side, our hearts are joined by a single thread.” Li Shangyin, Untitled](https://swaylia.com/en/wall/one-thread/): 身無彩鳳雙飛翼，心有靈犀一點通。
+- [“Peach and plum trees do not speak, yet a path forms beneath them.” Sima Qian, Records of the Grand Historian: General Li](https://swaylia.com/en/wall/path-under-the-peach-trees/): 桃李不言，下自成蹊。
+- [“We look at each other and never tire, only Jingting Mountain and I.” Li Bai, Sitting Alone by Jingting Mountain](https://swaylia.com/en/wall/never-tired-of-each-other/): 相看兩不厭，只有敬亭山。
+- [“Ground down and struck ten thousand times, still tough; let the wind blow from east, west, south or north.” Zheng Xie, Bamboo and Rock](https://swaylia.com/en/wall/bamboo-in-the-rock/): 千磨萬擊還堅勁，任爾東西南北風。
+- [“Not till we are lost, in other words, not till we have lost the world, do we begin to find ourselves” Henry David Thoreau, Walden](https://swaylia.com/en/wall/not-till-we-are-lost/)
+- [“Evening comes and it looks like snow. Can you drink a cup with me?” Bai Juyi, An Invitation to Liu Nineteen](https://swaylia.com/en/wall/a-cup-before-snow/): 晚來天欲雪，能飲一杯無？
+- [“The way that can be told is not the constant Way.” Laozi, Tao Te Ching, Chapter 1](https://swaylia.com/en/wall/the-way/): 道可道，非常道。
+- [“A lone boat, an old man in a straw cape, fishing alone in the cold river snow.” Liu Zongyuan, River Snow](https://swaylia.com/en/wall/river-snow/): 孤舟蓑笠翁，獨釣寒江雪。
+- [“Alone, a stranger in a strange place, I miss my family twice as much on every holiday.” Wang Wei, Thinking of My Brothers on the Double Ninth](https://swaylia.com/en/wall/double-ninth/): 獨在異鄉為異客，每逢佳節倍思親。
+- [“We are all in the gutter, but some of us are looking at the stars.” Oscar Wilde, Lady Windermere’s Fan](https://swaylia.com/en/wall/looking-at-the-stars/)
+- [“The sun is born from the sea before night is over; spring reaches the river before the old year ends.” Wang Wan, Mooring below Beigu Hill](https://swaylia.com/en/wall/spring-inside-the-old-year/): 海日生殘夜，江春入舊年。
+- [“Before me I cannot see the ancients; behind me I cannot see those to come.” Chen Zi’ang, Song on Climbing Youzhou Tower](https://swaylia.com/en/wall/before-me-after-me/): 前不見古人，後不見來者。
+- [“The spring river swells level with the sea, and the bright moon rises with the tide.” Zhang Ruoxu, Spring, River, Flowers, Moon, Night](https://swaylia.com/en/wall/tide-and-moon/): 春江潮水連海平，海上明月共潮生。
+- [“Where that face has gone I do not know; the peach blossom still smiles in the spring wind.” Cui Hu, Written at a Farmhouse South of the Capital](https://swaylia.com/en/wall/peach-blossom-face/): 人面不知何處去，桃花依舊笑春風。
+- [“I bite into a persimmon and a bell begins to ring, Hōryū-ji.” Masaoka Shiki, Kainan Shimbun](https://swaylia.com/en/wall/persimmon-and-bell/): 柿くへば鐘が鳴るなり法隆寺
+- [“All night in a small upstairs room I listen to spring rain; tomorrow in the deep lanes they will be selling apricot blossom.” Lu You, Spring Rain Clearing over Lin’an](https://swaylia.com/en/wall/apricot-blossom-lane/): 小樓一夜聽春雨，深巷明朝賣杏花。
+- [“The setting sun is endlessly beautiful, only that dusk is near.” Li Shangyin, On Leyou Heights](https://swaylia.com/en/wall/near-dusk/): 夕陽無限好，只是近黃昏。
+- [“Love conquers all; let us, too, yield to Love.” Virgil, Eclogues, 10](https://swaylia.com/en/wall/love-conquers-all/): Omnia vincit Amor: et nos cedamus Amori.
+- [“To take your hand, and grow old together with you.” The Book of Songs, Airs of Bei: Beating the Drum](https://swaylia.com/en/wall/hold-your-hand/): 執子之手，與子偕老。
+- [“Picking chrysanthemums by the east fence, I catch sight of the southern hills.” Tao Yuanming, Drinking Wine](https://swaylia.com/en/wall/chrysanthemums-by-the-fence/): 採菊東籬下，悠然見南山。
+- [“Shimmering water is lovely in the sun; misty hills are wonderful in the rain.” Su Shi, Drinking on the Lake, First Sun Then Rain](https://swaylia.com/en/wall/west-lake/): 水光瀲灩晴方好，山色空濛雨亦奇。
+- [“I have no fear of drifting clouds blocking my view, for I am standing on the highest storey.” Wang Anshi, Climbing Feilai Peak](https://swaylia.com/en/wall/above-the-clouds/): 不畏浮雲遮望眼，自緣身在最高層。
+- [“The heart has its reasons, which reason does not know.” Blaise Pascal, Pensées](https://swaylia.com/en/wall/reasons-of-the-heart/): Le cœur a ses raisons, que la raison ne connaît point.
+- [“Plum must yield to snow by three shades of white; snow loses to plum by one breath of scent.” Lu Meipo, Snow and Plum](https://swaylia.com/en/wall/plum-and-snow/): 梅須遜雪三分白，雪卻輸梅一段香。
+- [“Was it Zhou who dreamed he was a butterfly, or a butterfly dreaming it was Zhou?” Zhuangzi, On Making All Things Equal](https://swaylia.com/en/wall/butterfly-dream/): 不知周之夢為胡蝶與，胡蝶之夢為周與？
+- [“It plunges straight down three thousand feet, as if the Milky Way were falling from the sky.” Li Bai, Gazing at the Waterfall on Mount Lu](https://swaylia.com/en/wall/three-thousand-feet/): 飛流直下三千尺，疑是銀河落九天。
+- [“Heaven made my gifts and will find a use for them; a thousand gold pieces spent will come back again.” Li Bai, Bring In the Wine](https://swaylia.com/en/wall/made-for-a-reason/): 天生我材必有用，千金散盡還復來。
+- [“It’s no use going back to yesterday, because I was a different person then.” Lewis Carroll, Alice’s Adventures in Wonderland](https://swaylia.com/en/wall/a-different-person-then/)
+- [“Sunset clouds and a lone wild duck fly together; autumn water and endless sky are one color.” Wang Bo, Preface to the Pavilion of Prince Teng](https://swaylia.com/en/wall/water-and-sky-one-color/): 落霞與孤鶩齊飛，秋水共長天一色。
+- [“Where this heart is at peace, there is my home.” Su Shi, Calming the Waves: For Yuniang](https://swaylia.com/en/wall/home-is-where-the-heart-rests/): 此心安處是吾鄉。
+- [“Stars hang low over the wide plain; the moon surges as the great river flows.” Du Fu, Night Thoughts While Travelling](https://swaylia.com/en/wall/stars-hang-low/): 星垂平野闊，月湧大江流。
+- [“Drink one more cup with me; west of Yang Pass there will be no old friends.” Wang Wei, Seeing Yuan Er Off to Anxi](https://swaylia.com/en/wall/one-more-cup/): 勸君更盡一杯酒，西出陽關無故人。
+- [“To see a World in a Grain of Sand and a Heaven in a Wild Flower” William Blake, Auguries of Innocence](https://swaylia.com/en/wall/world-in-a-grain-of-sand/)
+- [“Who cut out all these slender leaves? The spring wind of the second month is like a pair of scissors.” He Zhizhang, Ode to the Willow](https://swaylia.com/en/wall/scissors-of-the-wind/): 不知細葉誰裁出，二月春風似剪刀。
+- [“The best years do not come twice; a day has no second morning.” Tao Yuanming, Miscellaneous Poems](https://swaylia.com/en/wall/no-second-morning/): 盛年不重來，一日難再晨。
+- [“I raise my cup to invite the moon; with my shadow we make three.” Li Bai, Drinking Alone under the Moon](https://swaylia.com/en/wall/cup-to-the-moon/): 舉杯邀明月，對影成三人。
+- [“I searched the crowd a thousand times; then I turned my head, and there, where the lanterns thin out, was the one.” Xin Qiji, Green Jade Cup: Lantern Festival](https://swaylia.com/en/wall/where-the-lanterns-thin/): 眾裡尋他千百度，驀然回首，那人卻在，燈火闌珊處。
+- [“A field of rapeseed flowers; the moon in the east, the sun in the west.” Yosa Buson, Collected Haiku of Buson](https://swaylia.com/en/wall/moon-east-sun-west/): 菜の花や月は東に日は西に
+- [“Wildfire cannot burn it all; the spring wind blows and it grows again.” Bai Juyi, Grass on the Ancient Plain](https://swaylia.com/en/wall/wild-grass/): 野火燒不盡，春風吹又生。
+- [“There was no road on the ground to begin with; when many people walk one way, a road is made.” Lu Xun, My Old Home](https://swaylia.com/en/wall/roads-are-made/): 其實地上本沒有路，走的人多了，也便成了路。
+- [“One must still have chaos in oneself to give birth to a dancing star.” Friedrich Nietzsche, Also sprach Zarathustra](https://swaylia.com/en/wall/a-dancing-star/): Man muss noch Chaos in sich haben, um einen tanzenden Stern gebären zu können.
+- [“The spring silkworm spins until it dies; the candle’s tears dry only when it is ash.” Li Shangyin, Untitled](https://swaylia.com/en/wall/silkworm-and-candle/): 春蠶到死絲方盡，蠟炬成灰淚始乾。
+- [“Learning without thinking leaves you lost; thinking without learning is dangerous.” The Analects of Confucius, Book 2, Wei Zheng](https://swaylia.com/en/wall/learn-and-think/): 學而不思則罔，思而不學則殆。
+- [“One day I shall climb to the very top and see how small all the other mountains are.” Du Fu, Gazing at Mount Tai](https://swaylia.com/en/wall/from-the-summit/): 會當凌絕頂，一覽眾山小。
+- [“The old steed lies in the stable, and its heart is still a thousand miles away.” Cao Cao, Though the Tortoise Lives Long](https://swaylia.com/en/wall/old-horse/): 老驥伏櫪，志在千里。
+- [“To travel hopefully is a better thing than to arrive” Robert Louis Stevenson, El Dorado](https://swaylia.com/en/wall/to-travel-hopefully/)
+- [“As if a spring wind had come overnight, a thousand, ten thousand pear trees are in bloom.” Cen Shen, Song of White Snow](https://swaylia.com/en/wall/pear-blossom-snow/): 忽如一夜春風來，千樹萬樹梨花開。
+- [“The greatest music has hardly a sound; the greatest image has no shape.” Laozi, Tao Te Ching, Chapter 41](https://swaylia.com/en/wall/great-music/): 大音希聲，大象無形。
+- [“I walk to where the water ends, then sit and watch the clouds rise.” Wang Wei, My Retreat at Mount Zhongnan](https://swaylia.com/en/wall/where-the-water-ends/): 行到水窮處，坐看雲起時。
+- [“Beyond the pavilion, beside the old road, green grass runs all the way to the sky.” Li Shutong, Farewell](https://swaylia.com/en/wall/farewell-song/): 長亭外，古道邊，芳草碧連天。
+- [“Do I contradict myself? Very well then I contradict myself, (I am large, I contain multitudes.)” Walt Whitman, Song of Myself](https://swaylia.com/en/wall/i-contain-multitudes/)
+- [“Don’t you know, don’t you know? The green must be plump now and the red grown thin.” Li Qingzhao, Like a Dream](https://swaylia.com/en/wall/more-green-less-red/): 知否，知否？應是綠肥紅瘦。
+- [“Year after year the flowers look alike; year after year the people are not the same.” Liu Xiyi, Lament for the White-Haired Old Man](https://swaylia.com/en/wall/flowers-alike/): 年年歲歲花相似，歲歲年年人不同。
+- [“The plain is so wide that the sky sinks below the trees; the river so clear that the moon comes close.” Meng Haoran, Mooring on the Jiande River](https://swaylia.com/en/wall/moon-close-by/): 野曠天低樹，江清月近人。
+- [“Day after day I think of you and do not see you; we drink from the same long river.” Li Zhiyi, Song of Divination](https://swaylia.com/en/wall/same-river/): 日日思君不見君，共飲長江水。
+- [“I’m nobody! Who are you?” Emily Dickinson, Poems, Second Series](https://swaylia.com/en/wall/im-nobody/)
+- [“Two or three sprigs of peach blossom beyond the bamboo; when the spring river warms, the ducks are first to know.” Su Shi, On Huichong’s Painting of the Spring River](https://swaylia.com/en/wall/ducks-know-first/): 竹外桃花三兩枝，春江水暖鴨先知。
+- [“How much sorrow can one person hold? Like a whole river of spring water flowing east.” Li Yu, The Beautiful Lady Yu](https://swaylia.com/en/wall/a-river-of-sorrow/): 問君能有幾多愁？恰似一江春水向東流。
+- [“When you go, weary of the sight of me, I will let you go gently, without a word.” Kim Sowol, Azaleas](https://swaylia.com/en/wall/azaleas/): 나 보기가 역겨워 가실 때에는 말없이 고이 보내 드리오리다
+- [“Blue, blue is your collar; long, long is my heart.” The Book of Songs, Airs of Zheng: Blue Collar](https://swaylia.com/en/wall/blue-is-your-collar/): 青青子衿，悠悠我心。
+- [“Summer grasses, all that is left of the warriors’ dreams.” Matsuo Bashō, The Narrow Road to the Deep North](https://swaylia.com/en/wall/summer-grasses/): 夏草や兵どもが夢の跡
+- [“He is somewhere on this mountain, but the clouds are so deep I cannot say where.” Jia Dao, Looking for a Hermit and Not Finding Him](https://swaylia.com/en/wall/deep-in-the-clouds/): 只在此山中，雲深不知處。
+- [“One day the great roc will rise with the wind and spiral straight up ninety thousand miles.” Li Bai, To Li Yong](https://swaylia.com/en/wall/the-great-roc/): 大鵬一日同風起，摶搖直上九萬里。
+- [“It weeps in my heart as it rains on the town.” Paul Verlaine, Romances sans paroles](https://swaylia.com/en/wall/it-rains-in-my-heart/): Il pleure dans mon cœur comme il pleut sur la ville
+- [“Gather as many as you can; nothing else means ‘I miss you’ so well.” Wang Wei, Longing](https://swaylia.com/en/wall/red-beans/): 願君多采擷，此物最相思。
+- [“Those who know me say my heart is sad; those who do not ask what I am looking for.” The Book of Songs, Airs of the Royal Domain: Millet](https://swaylia.com/en/wall/those-who-know-me/): 知我者，謂我心憂；不知我者，謂我何求。
+- [“The lone sail fades into the blue until only the Yangtze is left, flowing to the edge of the sky.” Li Bai, Seeing Meng Haoran Off at Yellow Crane Tower](https://swaylia.com/en/wall/lone-sail/): 孤帆遠影碧空盡，唯見長江天際流。
+- [“The great river flows east, and its waves have washed away the brilliant figures of a thousand ages.” Su Shi, The Charms of Niannu: Red Cliff](https://swaylia.com/en/wall/great-river-east/): 大江東去，浪淘盡，千古風流人物。
+- [“Isn’t it nice to think that tomorrow is a new day with no mistakes in it yet?” L. M. Montgomery, Anne of Green Gables](https://swaylia.com/en/wall/no-mistakes-in-it-yet/)
+- [“Since ancient times autumn has made people sad; I say an autumn day beats a spring morning.” Liu Yuxi, Autumn Song](https://swaylia.com/en/wall/autumn-beats-spring/): 自古逢秋悲寂寥，我言秋日勝春朝。
+- [“Not made glad by outward things, nor sad on one’s own account.” Fan Zhongyan, Memorial to Yueyang Tower](https://swaylia.com/en/wall/not-for-gain-not-for-loss/): 不以物喜，不以己悲。
+- [“The stars look the same, yet this is not last night. For whom do I stand in the wind and dew at midnight?” Huang Jingren, Tender Thoughts](https://swaylia.com/en/wall/not-last-nights-stars/): 似此星辰非昨夜，為誰風露立中宵。
+- [“With a true friend anywhere within the seas, the ends of the earth are next door.” Wang Bo, Farewell to Vice-Prefect Du](https://swaylia.com/en/wall/neighbours-at-the-worlds-end/): 海內存知己，天涯若比鄰。
+- [“If Winter comes, can Spring be far behind?” Percy Bysshe Shelley, Ode to the West Wind](https://swaylia.com/en/wall/if-winter-comes/)
+- [“Petals fall and one person stands alone; in the fine rain the swallows fly in pairs.” Yan Jidao, Immortal by the River](https://swaylia.com/en/wall/swallows-in-pairs/): 落花人獨立，微雨燕雙飛。
+- [“Nothing to be done, the flowers fall; as if we had met before, the swallows come back.” Yan Shu, Sands of the Washing Stream](https://swaylia.com/en/wall/swallows-return/): 無可奈何花落去，似曾相識燕歸來。
+- [“The moon sets, crows call, frost fills the sky; river maples and fishing lamps face a sleepless grief.” Zhang Ji, Moored for the Night at Maple Bridge](https://swaylia.com/en/wall/maple-bridge/): 月落烏啼霜滿天，江楓漁火對愁眠。
+- [“I ask the world, what is this thing called love, that it makes us pledge our very lives?” Yuan Haowen, Groping for Fish: The Wild Goose Mound](https://swaylia.com/en/wall/what-is-love/): 問世間，情是何物，直教生死相許？
+- [“This world of dew is a world of dew, and yet, and yet.” Kobayashi Issa, Oraga Haru (The Spring of My Life)](https://swaylia.com/en/wall/this-world-of-dew/): 露の世は露の世ながらさりながら
+- [“It slips in with the wind by night and waters everything, too fine to make a sound.” Du Fu, Welcome Rain on a Spring Night](https://swaylia.com/en/wall/good-rain/): 隨風潛入夜，潤物細無聲。
+- [“It passes on like this, never ceasing day or night.” The Analects of Confucius, Book 9, Zi Han](https://swaylia.com/en/wall/the-river-passes/): 逝者如斯夫，不舍晝夜。
+- [“Traveller, there is no road; the road is made by walking.” Antonio Machado, Campos de Castilla: Proverbios y cantares](https://swaylia.com/en/wall/the-road-is-made-by-walking/): Caminante, no hay camino, se hace camino al andar.
+- [“When shall we trim the candle together by the west window and talk of tonight, the night rain on the Ba mountains?” Li Shangyin, Night Rain, Sent North](https://swaylia.com/en/wall/rain-on-the-ba-mountains/): 何當共剪西窗燭，卻話巴山夜雨時。
+- [“Only when the year turns cold do we see that pine and cypress are the last to fade.” The Analects of Confucius, Book 9, Zi Han](https://swaylia.com/en/wall/pines-in-the-cold/): 歲寒，然後知松柏之後彫也。
+- [“Alone in the deep bamboo I play the zither, then whistle long and loud.” Wang Wei, The House in the Bamboo](https://swaylia.com/en/wall/bamboo-grove/): 獨坐幽篁裡，彈琴復長嘯。
+- [“The road is long, long and far to go; I will search high and low.” Qu Yuan, Encountering Sorrow](https://swaylia.com/en/wall/the-road-is-long/): 路漫漫其修遠兮，吾將上下而求索。
+- [“Earth laughs in flowers” Ralph Waldo Emerson, Hamatreya](https://swaylia.com/en/wall/earth-laughs-in-flowers/)
+- [“A few sprigs of plum in the corner of the wall, blooming alone in the cold.” Wang Anshi, Plum Blossoms](https://swaylia.com/en/wall/plum-in-the-corner/): 牆角數枝梅，凌寒獨自開。
+- [“A journey of a thousand miles begins beneath your feet.” Laozi, Tao Te Ching, Chapter 64](https://swaylia.com/en/wall/the-first-step/): 千里之行，始於足下。
+- [“No one to be seen in the empty hills, only the echo of voices.” Wang Wei, Deer Fence](https://swaylia.com/en/wall/voices-in-empty-hills/): 空山不見人，但聞人語響。
+- [“Quietly I am leaving, just as quietly I came.” Xu Zhimo, Leaving Cambridge Again](https://swaylia.com/en/wall/quietly-i-leave/): 輕輕的我走了，正如我輕輕的來。
+- [“It is not down in any map; true places never are.” Herman Melville, Moby-Dick](https://swaylia.com/en/wall/true-places/)
+- [“A young lotus has barely shown its pointed tip, and already a dragonfly is standing on it.” Yang Wanli, The Small Pond](https://swaylia.com/en/wall/dragonfly-already-there/): 小荷才露尖尖角，早有蜻蜓立上頭。
+- [“Swallows go, and there is a time they come back; willows wither, and there is a time they are green again.” Zhu Ziqing, In Haste](https://swaylia.com/en/wall/where-the-days-go/): 燕子去了，有再來的時候；楊柳枯了，有再青的時候。
+- [“At ease, I notice the osmanthus falling; the night is still, the spring hills empty.” Wang Wei, Birdsong Brook](https://swaylia.com/en/wall/osmanthus-falls/): 人閒桂花落，夜靜春山空。
+- [“There is no getting rid of this feeling; no sooner does it leave the brow than it rises to the heart.” Li Qingzhao, A Sprig of Plum Blossom](https://swaylia.com/en/wall/from-brow-to-heart/): 此情無計可消除，才下眉頭，卻上心頭。
+- [“We are such stuff as dreams are made on, and our little life is rounded with a sleep.” William Shakespeare, The Tempest](https://swaylia.com/en/wall/such-stuff-as-dreams/)
+- [“The spring wind has greened the south bank again; when will the bright moon light my way home?” Wang Anshi, Moored at Guazhou](https://swaylia.com/en/wall/green-again/): 春風又綠江南岸，明月何時照我還。
+- [“What are the places of a life like? Like a wild goose stepping on snowy mud.” Su Shi, Remembering Mianchi, in Reply to Ziyou](https://swaylia.com/en/wall/footprints-in-snow/): 人生到處知何似，應似飛鴻踏雪泥。
+
+## 詩詞與名言明信片
+
+- [「海上生明月，天涯共此時。」張九齡〈望月懷遠〉](https://swaylia.com/wall/moon-over-the-sea/)：明月從海面升起，遠在天邊的人，此刻也看著同一個月亮。
+- [「回首向來蕭瑟處，歸去，也無風雨也無晴。」蘇軾〈定風波〉](https://swaylia.com/wall/neither-rain-nor-shine/)：回頭看剛才淒風苦雨的地方，回去吧，對我來說，風雨和晴天都沒有差別。
+- [「大江東去，浪淘盡，千古風流人物。」蘇軾〈念奴嬌．赤壁懷古〉](https://swaylia.com/wall/great-river-east/)：大江向東流去，浪花淘盡了千百年來所有的英雄人物。
+- [「接天蓮葉無窮碧，映日荷花別樣紅。」楊萬里〈曉出淨慈寺送林子方〉](https://swaylia.com/wall/lotus-to-the-sky/)：蓮葉一路連到天邊，綠得沒有盡頭。太陽照著的荷花，紅得特別好看。
+- [「古池や蛙飛びこむ水の音」松尾芭蕉《蛙合》](https://swaylia.com/wall/the-old-pond/)：古老的池塘，青蛙跳進去，水的聲音。
+- [「但願人長久，千里共嬋娟。」蘇軾〈水調歌頭〉](https://swaylia.com/wall/share-the-moon/)：只希望我們都平安長久，隔著千里，也能一起看這輪月亮。
+- [「梅須遜雪三分白，雪卻輸梅一段香。」盧梅坡〈雪梅〉](https://swaylia.com/wall/plum-and-snow/)：梅花比雪少了三分白，雪卻比梅花少了一段香。
+- [「Tyger Tyger, burning bright, in the forests of the night」威廉．布雷克〈虎〉](https://swaylia.com/wall/tyger-tyger/)：老虎，老虎，在黑夜的森林裡燃燒發亮。
+- [「大漠孤煙直，長河落日圓。」王維〈使至塞上〉](https://swaylia.com/wall/smoke-and-sun/)：廣大的沙漠上，一縷煙筆直升起。長長的河面上，落日渾圓。
+- [「行到水窮處，坐看雲起時。」王維〈終南別業〉](https://swaylia.com/wall/where-the-water-ends/)：沿著溪水走到盡頭，就坐下來，看雲慢慢升起。
+- [「人面不知何處去，桃花依舊笑春風。」崔護〈題都城南莊〉](https://swaylia.com/wall/peach-blossom-face/)：那個人不知道去了哪裡，桃花還是一樣，在春風裡笑著。
+- [「稻花香裡說豐年，聽取蛙聲一片。」辛棄疾〈西江月．夜行黃沙道中〉](https://swaylia.com/wall/frogs-foretell/)：稻花飄香，大家說著今年會豐收，耳邊是一大片青蛙的叫聲。
+- [「舉頭望明月，低頭思故鄉。」李白〈靜夜思〉](https://swaylia.com/wall/quiet-night/)：抬頭看見明月，低下頭，想的就是家鄉。
+- [「問世間，情是何物，直教生死相許？」元好問〈摸魚兒．雁丘詞〉](https://swaylia.com/wall/what-is-love/)：想問這個世間，情到底是什麼，竟讓人把生死都交付出去？
+- [「柿くへば鐘が鳴るなり法隆寺」正岡子規《海南新聞》](https://swaylia.com/wall/persimmon-and-bell/)：一咬下柿子，鐘就響了，法隆寺。
+- [「野火燒不盡，春風吹又生。」白居易〈賦得古原草送別〉](https://swaylia.com/wall/wild-grass/)：野火燒不完，春風一吹，又長出來了。
+- [「夕陽無限好，只是近黃昏。」李商隱〈登樂遊原〉](https://swaylia.com/wall/near-dusk/)：夕陽美得沒有盡頭，只是已經靠近黃昏。
+- [「Über allen Gipfeln ist Ruh」歌德〈漫遊者夜歌〉](https://swaylia.com/wall/over-all-the-hilltops/)：所有的山峰之上，一片寂靜。
+- [「何當共剪西窗燭，卻話巴山夜雨時。」李商隱〈夜雨寄北〉](https://swaylia.com/wall/rain-on-the-ba-mountains/)：什麼時候能一起坐在西窗下剪燭芯，再聊起今晚巴山下雨的時候。
+- [「夏草や兵どもが夢の跡」松尾芭蕉《奧之細道》](https://swaylia.com/wall/summer-grasses/)：夏天的草啊，武士們的夢，只剩下這片痕跡。
+- [「會當凌絕頂，一覽眾山小。」杜甫〈望嶽〉](https://swaylia.com/wall/from-the-summit/)：總有一天要登上最高峰，把群山都看小了。
+- [「不畏浮雲遮望眼，自緣身在最高層。」王安石〈登飛來峰〉](https://swaylia.com/wall/above-the-clouds/)：不怕浮雲擋住視線，因為我就站在最高的地方。
+- [「Not till we are lost, in other words, not till we have lost the world, do we begin to find ourselves」梭羅《湖濱散記》](https://swaylia.com/wall/not-till-we-are-lost/)：直到我們迷了路，換句話說，直到失去了這個世界，我們才開始找到自己。
+- [「忽如一夜春風來，千樹萬樹梨花開。」岑參〈白雪歌送武判官歸京〉](https://swaylia.com/wall/pear-blossom-snow/)：好像一夜之間春風吹來，千萬棵樹都開滿了梨花。
+- [「知我者，謂我心憂；不知我者，謂我何求。」《詩經．王風．黍離》](https://swaylia.com/wall/those-who-know-me/)：懂我的人，說我心裡憂愁。不懂我的人，問我還想要什麼。
+- [「不識廬山真面目，只緣身在此山中。」蘇軾〈題西林壁〉](https://swaylia.com/wall/true-face-of-mount-lu/)：看不清廬山真正的樣子，只因為自己就在山裡面。
+- [「長風破浪會有時，直掛雲帆濟滄海。」李白〈行路難〉](https://swaylia.com/wall/ride-the-wind/)：總會有乘著長風、衝破大浪的時候，到那時掛起雲帆，橫渡大海。
+- [「Do I contradict myself? Very well then I contradict myself, (I am large, I contain multitudes.)」惠特曼〈自我之歌〉](https://swaylia.com/wall/i-contain-multitudes/)：我自相矛盾嗎？好吧，我就是自相矛盾，（我很大，我裡面有許許多多的人。）
+- [「知否，知否？應是綠肥紅瘦。」李清照〈如夢令〉](https://swaylia.com/wall/more-green-less-red/)：知道嗎？知道嗎？應該是綠葉變多，紅花變少了。
+- [「不以物喜，不以己悲。」范仲淹〈岳陽樓記〉](https://swaylia.com/wall/not-for-gain-not-for-loss/)：不因為外物的好壞而高興，也不因為自己的得失而難過。
+- [「露從今夜白，月是故鄉明。」杜甫〈月夜憶舍弟〉](https://swaylia.com/wall/moon-of-home/)：今晚起進入白露，露水轉白了。月亮，還是故鄉的最亮。
+- [「桃花潭水深千尺，不及汪倫送我情。」李白〈贈汪倫〉](https://swaylia.com/wall/deep-as-the-pool/)：桃花潭的水有千尺深，也比不上汪倫來送我的情意。
+- [「We are such stuff as dreams are made on, and our little life is rounded with a sleep.」莎士比亞《暴風雨》](https://swaylia.com/wall/such-stuff-as-dreams/)：我們是用做夢的材料做成的，短短的一生，被一場睡眠圍繞著。
+- [「竹外桃花三兩枝，春江水暖鴨先知。」蘇軾〈惠崇春江晚景〉](https://swaylia.com/wall/ducks-know-first/)：竹林外開了兩三枝桃花。春天的江水變暖，鴨子最先知道。
+- [「盛年不重來，一日難再晨。」陶淵明〈雜詩〉](https://swaylia.com/wall/no-second-morning/)：青春不會再來一次，一天也不會有第二個早晨。
+- [「Carpe diem, quam minimum credula postero.」賀拉斯《頌歌集》](https://swaylia.com/wall/carpe-diem/)：摘下今天吧，別太相信明天。
+- [「蒹葭蒼蒼，白露為霜。所謂伊人，在水一方。」《詩經．秦風．蒹葭》](https://swaylia.com/wall/across-the-water/)：蘆葦長得茂盛，露水結成了霜。我想念的那個人，就在水的那一邊。
+- [「雪とけて村一ぱいの子ども哉」小林一茶《七番日記》](https://swaylia.com/wall/a-village-full-of-children/)：雪融了，整個村子都是小孩。
+- [「只在此山中，雲深不知處。」賈島〈尋隱者不遇〉](https://swaylia.com/wall/deep-in-the-clouds/)：就在這座山裡，只是雲太深，不知道在哪裡。
+- [「其實地上本沒有路，走的人多了，也便成了路。」魯迅〈故鄉〉](https://swaylia.com/wall/roads-are-made/)：地上原本沒有路，走的人多了，就變成路了。
+- [「Le cœur a ses raisons, que la raison ne connaît point.」帕斯卡《思想錄》](https://swaylia.com/wall/reasons-of-the-heart/)：心有它的道理，是理智所不知道的。
+- [「曾經滄海難為水，除卻巫山不是雲。」元稹〈離思〉](https://swaylia.com/wall/once-seen-the-sea/)：見過大海，別處的水就很難再算是水。除了巫山，別處的雲都不算是雲。
+- [「歲寒，然後知松柏之後彫也。」《論語．子罕》](https://swaylia.com/wall/pines-in-the-cold/)：到了一年最冷的時候，才知道松樹和柏樹是最後凋謝的。
+- [「飛流直下三千尺，疑是銀河落九天。」李白〈望廬山瀑布〉](https://swaylia.com/wall/three-thousand-feet/)：瀑布飛瀉而下三千尺，讓人懷疑是銀河從天上掉了下來。
+- [「老驥伏櫪，志在千里。」曹操〈龜雖壽〉](https://swaylia.com/wall/old-horse/)：老馬趴在馬槽旁，心裡想的還是奔跑千里。
+- [「Isn’t it nice to think that tomorrow is a new day with no mistakes in it yet?」蒙哥馬利《清秀佳人》](https://swaylia.com/wall/no-mistakes-in-it-yet/)：想到明天是全新的一天，還沒有犯過任何錯，不是很棒嗎？
+- [「自古逢秋悲寂寥，我言秋日勝春朝。」劉禹錫〈秋詞〉](https://swaylia.com/wall/autumn-beats-spring/)：從古到今，大家遇到秋天就感嘆冷清，我卻說秋天比春天還好。
+- [「千里之行，始於足下。」老子《道德經》第六十四章](https://swaylia.com/wall/the-first-step/)：走一千里的路，是從腳下這一步開始的。
+- [「鳥宿池邊樹，僧敲月下門。」賈島〈題李凝幽居〉](https://swaylia.com/wall/knock-at-the-gate/)：鳥兒睡在池邊的樹上，和尚在月光下敲門。
+- [「獨在異鄉為異客，每逢佳節倍思親。」王維〈九月九日憶山東兄弟〉](https://swaylia.com/wall/double-ninth/)：一個人在外地當異鄉人，每到過節，就加倍想念家人。
+- [「I wandered lonely as a cloud that floats on high o’er vales and hills」華茲華斯〈水仙〉](https://swaylia.com/wall/lonely-as-a-cloud/)：我獨自漫遊，像一朵雲，高高飄過山谷和山丘。
+- [「落花人獨立，微雨燕雙飛。」晏幾道〈臨江仙〉](https://swaylia.com/wall/swallows-in-pairs/)：花落下來，人獨自站著。細雨裡，燕子成雙地飛。
+- [「年年歲歲花相似，歲歲年年人不同。」劉希夷〈代悲白頭翁〉](https://swaylia.com/wall/flowers-alike/)：每一年的花看起來都差不多，看花的人卻每一年都不一樣。
+- [「明月松間照，清泉石上流。」王維〈山居秋暝〉](https://swaylia.com/wall/moon-in-the-pines/)：月光從松樹之間照下來，泉水在石頭上流過去。
+- [「此情可待成追憶，只是當時已惘然。」李商隱〈錦瑟〉](https://swaylia.com/wall/even-then-a-blur/)：這份感情哪裡要等到回憶時才覺得悵惘，當時就已經茫然了。
+- [「“Hope” is the thing with feathers that perches in the soul」狄金生〈“Hope” is the thing with feathers〉](https://swaylia.com/wall/hope-with-feathers/)：希望是長著羽毛的東西，停在靈魂裡。
+- [「隨風潛入夜，潤物細無聲。」杜甫〈春夜喜雨〉](https://swaylia.com/wall/good-rain/)：春雨隨著風，悄悄在夜裡落下，滋潤萬物，細得沒有聲音。
+- [「問君能有幾多愁？恰似一江春水向東流。」李煜〈虞美人〉](https://swaylia.com/wall/a-river-of-sorrow/)：問你心裡有多少愁？就像一整條春天的江水，向東流去。
+- [「Man muss noch Chaos in sich haben, um einen tanzenden Stern gebären zu können.」尼采《查拉圖斯特拉如是說》](https://swaylia.com/wall/a-dancing-star/)：心裡還要有混沌，才能生出一顆跳舞的星星。
+- [「兩情若是久長時，又豈在朝朝暮暮。」秦觀〈鵲橋仙〉](https://swaylia.com/wall/magpie-bridge/)：兩個人的感情如果能長久，又何必一定要天天在一起。
+- [「荒海や佐渡によこたふ天河」松尾芭蕉《奧之細道》](https://swaylia.com/wall/river-of-heaven/)：洶湧的海，銀河橫臥在佐渡島上。
+- [「獨坐幽篁裡，彈琴復長嘯。」王維〈竹里館〉](https://swaylia.com/wall/bamboo-grove/)：一個人坐在幽深的竹林裡，彈彈琴，再放聲長嘯。
+- [「大鵬一日同風起，摶搖直上九萬里。」李白〈上李邕〉](https://swaylia.com/wall/the-great-roc/)：大鵬鳥總有一天會隨著風飛起，乘著旋風直上九萬里。
+- [「To travel hopefully is a better thing than to arrive」史蒂文森〈黃金國〉](https://swaylia.com/wall/to-travel-hopefully/)：懷著希望上路，比抵達更好。
+- [「牆角數枝梅，凌寒獨自開。」王安石〈梅花〉](https://swaylia.com/wall/plum-in-the-corner/)：牆角有幾枝梅花，在寒冷裡自己開了。
+- [「本來無一物，何處惹塵埃。」惠能《六祖壇經》](https://swaylia.com/wall/nothing-from-the-start/)：本來就什麼都沒有，灰塵要沾在哪裡？
+- [「孤舟蓑笠翁，獨釣寒江雪。」柳宗元〈江雪〉](https://swaylia.com/wall/river-snow/)：一艘小船，一個披蓑戴笠的老人，獨自在下雪的江上釣魚。
+- [「天生我材必有用，千金散盡還復來。」李白〈將進酒〉](https://swaylia.com/wall/made-for-a-reason/)：老天給我才能，一定有用得上的地方。千金花光了，還會再回來。
+- [「It is not down in any map; true places never are.」梅爾維爾《白鯨記》](https://swaylia.com/wall/true-places/)：任何地圖上都找不到它。真正的地方，從來都不在地圖上。
+- [「小荷才露尖尖角，早有蜻蜓立上頭。」楊萬里〈小池〉](https://swaylia.com/wall/dragonfly-already-there/)：小荷葉才剛露出尖尖的角，就有蜻蜓停在上面了。
+- [「上善若水。水善利萬物而不爭。」老子《道德經》第八章](https://swaylia.com/wall/like-water/)：最高的善就像水。水滋養萬物，卻不和誰爭。
+- [「春江潮水連海平，海上明月共潮生。」張若虛〈春江花月夜〉](https://swaylia.com/wall/tide-and-moon/)：春天的江水漲得和海一樣平，明月隨著潮水一起升起來。
+- [「勸君更盡一杯酒，西出陽關無故人。」王維〈送元二使安西〉](https://swaylia.com/wall/one-more-cup/)：再喝一杯吧，往西出了陽關，就沒有老朋友了。
+- [「The course of true love never did run smooth」莎士比亞《仲夏夜之夢》](https://swaylia.com/wall/true-love-never-ran-smooth/)：真愛的路，從來就不平坦。
+- [「春風又綠江南岸，明月何時照我還。」王安石〈泊船瓜洲〉](https://swaylia.com/wall/green-again/)：春風又把江南岸吹綠了，明月什麼時候才照著我回家？
+- [「無可奈何花落去，似曾相識燕歸來。」晏殊〈浣溪沙〉](https://swaylia.com/wall/swallows-return/)：花要落，誰也沒辦法。飛回來的燕子，好像在哪裡見過。
+- [「Omnia vincit Amor: et nos cedamus Amori.」維吉爾《牧歌集》](https://swaylia.com/wall/love-conquers-all/)：愛征服一切，我們也向愛認輸吧。
+- [「衣帶漸寬終不悔，為伊消得人憔悴。」柳永〈蝶戀花〉](https://swaylia.com/wall/loose-belt/)：衣帶越來越鬆，也不後悔。為了她，憔悴也值得。
+- [「露の世は露の世ながらさりながら」小林一茶《我春集》](https://swaylia.com/wall/this-world-of-dew/)：人世就像露水。我知道人世就像露水，可是，可是。
+- [「春潮帶雨晚來急，野渡無人舟自橫。」韋應物〈滁州西澗〉](https://swaylia.com/wall/boat-on-its-own/)：傍晚下雨，春天的潮水漲得又快又急。郊野的渡口沒有人，小船自己橫在水面。
+- [「逝者如斯夫，不舍晝夜。」《論語．子罕》](https://swaylia.com/wall/the-river-passes/)：流逝的時光就像這河水，日夜不停。
+- [「Il pleure dans mon cœur comme il pleut sur la ville」魏爾倫《無言歌集》](https://swaylia.com/wall/it-rains-in-my-heart/)：我的心在流淚，就像城裡在下雨。
+- [「身無彩鳳雙飛翼，心有靈犀一點通。」李商隱〈無題〉](https://swaylia.com/wall/one-thread/)：身上沒有彩鳳的翅膀，不能飛到你身邊，兩顆心卻像靈犀，有一線相通。
+- [「問渠那得清如許？為有源頭活水來。」朱熹〈觀書有感〉](https://swaylia.com/wall/living-water/)：問池塘的水怎麼能這麼清？因為源頭一直有活水流進來。
+- [「孤帆遠影碧空盡，唯見長江天際流。」李白〈黃鶴樓送孟浩然之廣陵〉](https://swaylia.com/wall/lone-sail/)：孤帆的影子越來越遠，消失在碧藍的天邊，只剩下長江流向天際。
+- [「路漫漫其修遠兮，吾將上下而求索。」屈原〈離騷〉](https://swaylia.com/wall/the-road-is-long/)：前面的路又長又遠，我會上上下下地去追尋。
+- [「Let life be beautiful like summer flowers and death like autumn leaves.」泰戈爾《漂鳥集》第八十二首](https://swaylia.com/wall/summer-flowers-autumn-leaves/)：願生如夏花般燦爛，死如秋葉般靜美。
+- [「枯藤老樹昏鴉，小橋流水人家。」馬致遠〈天淨沙．秋思〉](https://swaylia.com/wall/withered-vines/)：枯萎的藤，老去的樹，黃昏的烏鴉。小小的橋，流動的水，有人住的房子。
+- [「子非魚，安知魚之樂？」莊子〈秋水〉](https://swaylia.com/wall/the-joy-of-fish/)：你又不是魚，怎麼知道魚的快樂？
+- [「星垂平野闊，月湧大江流。」杜甫〈旅夜書懷〉](https://swaylia.com/wall/stars-hang-low/)：星星低垂，原野更顯遼闊。月影在水裡翻湧，大江往前奔流。
+- [「長亭外，古道邊，芳草碧連天。」李叔同〈送別〉](https://swaylia.com/wall/farewell-song/)：長亭外面，古老的路旁，青草一路綠到天邊。
+- [「A thing of beauty is a joy for ever」濟慈《恩底彌翁》](https://swaylia.com/wall/a-joy-for-ever/)：美的事物，是永遠的喜悅。
+- [「兩個黃鸝鳴翠柳，一行白鷺上青天。」杜甫〈絕句〉](https://swaylia.com/wall/siskins-and-egrets/)：兩隻黃鸝在翠綠的柳樹上鳴叫，一行白鷺飛上青天。
+- [「燕子去了，有再來的時候；楊柳枯了，有再青的時候。」朱自清〈匆匆〉](https://swaylia.com/wall/where-the-days-go/)：燕子飛走了還會回來，楊柳枯了還會再綠。
+- [「舉杯邀明月，對影成三人。」李白〈月下獨酌〉](https://swaylia.com/wall/cup-to-the-moon/)：舉起酒杯請月亮一起喝，加上自己的影子，就有三個人了。
+- [「日日思君不見君，共飲長江水。」李之儀〈卜算子〉](https://swaylia.com/wall/same-river/)：天天想你，卻見不到你，我們喝的是同一條長江的水。
+- [「I’m nobody! Who are you?」狄金生〈I’m nobody! Who are you?〉](https://swaylia.com/wall/im-nobody/)：我是無名小卒！你是誰？
+- [「日出江花紅勝火，春來江水綠如藍。」白居易〈憶江南〉](https://swaylia.com/wall/redder-than-fire/)：太陽出來，江邊的花比火還紅。春天到了，江水綠得像藍草。
+- [「人生到處知何似，應似飛鴻踏雪泥。」蘇軾〈和子由澠池懷舊〉](https://swaylia.com/wall/footprints-in-snow/)：人生走過的地方像什麼？像飛過的雁，在雪地上踩了幾個腳印。
+- [「L’amor che move il sole e l’altre stelle」但丁《神曲．天堂篇》](https://swaylia.com/wall/love-that-moves-the-sun/)：是愛，推動著太陽和其他的星星。
+- [「執子之手，與子偕老。」《詩經．邶風．擊鼓》](https://swaylia.com/wall/hold-your-hand/)：牽著你的手，和你一起變老。
+- [「春の海終日のたりのたり哉」與謝蕪村《蕪村句集》](https://swaylia.com/wall/spring-sea/)：春天的海，整天，慢慢地，慢慢地起伏。
+- [「山重水複疑無路，柳暗花明又一村。」陸游〈遊山西村〉](https://swaylia.com/wall/one-more-village/)：山一重水一重，以為沒有路了，柳樹成蔭、花開明亮的地方，又出現一個村子。
+- [「苔花如米小，也學牡丹開。」袁枚〈苔〉](https://swaylia.com/wall/moss-blooms-too/)：苔蘚的花小得像米粒，也學牡丹那樣，認真地開。
+- [「Earth laughs in flowers」愛默生〈哈馬特雷亞〉](https://swaylia.com/wall/earth-laughs-in-flowers/)：大地用花朵來笑。
+- [「柴門聞犬吠，風雪夜歸人。」劉長卿〈逢雪宿芙蓉山主人〉](https://swaylia.com/wall/home-through-the-snow/)：柴門外傳來狗叫聲，有人在風雪的夜裡回家了。
+- [「桃李不言，下自成蹊。」司馬遷《史記．李將軍列傳》](https://swaylia.com/wall/path-under-the-peach-trees/)：桃樹和李樹不會說話，樹下卻自然走出一條路來。
+- [「空山不見人，但聞人語響。」王維〈鹿柴〉](https://swaylia.com/wall/voices-in-empty-hills/)：空蕩的山裡看不到人，卻聽得見有人說話的聲音。
+- [「欲窮千里目，更上一層樓。」王之渙〈登鸛雀樓〉](https://swaylia.com/wall/one-more-storey/)：想要看到千里之外，就再往上爬一層樓。
+- [「I am no bird; and no net ensnares me」夏綠蒂．勃朗特《簡愛》](https://swaylia.com/wall/i-am-no-bird/)：我不是鳥，沒有網能困住我。
+- [「停車坐愛楓林晚，霜葉紅於二月花。」杜牧〈山行〉](https://swaylia.com/wall/maple-evening/)：停下車來，只因為喜歡傍晚的楓林。經過霜的葉子，比二月的花還紅。
+- [「道可道，非常道。」老子《道德經》第一章](https://swaylia.com/wall/the-way/)：說得出來的道，就不是永恆不變的道。
+- [「野曠天低樹，江清月近人。」孟浩然〈宿建德江〉](https://swaylia.com/wall/moon-close-by/)：原野空曠，天空看起來比樹還低。江水清澈，月亮好像就在身邊。
+- [「海內存知己，天涯若比鄰。」王勃〈送杜少府之任蜀州〉](https://swaylia.com/wall/neighbours-at-the-worlds-end/)：只要世上有知心的朋友，就算遠在天邊，也像住在隔壁。
+- [「To see a World in a Grain of Sand and a Heaven in a Wild Flower」威廉．布雷克〈天真的預言〉](https://swaylia.com/wall/world-in-a-grain-of-sand/)：在一粒沙裡看見世界，在一朵野花裡看見天堂。
+- [「春色滿園關不住，一枝紅杏出牆來。」葉紹翁〈遊園不值〉](https://swaylia.com/wall/over-the-wall/)：滿園的春色關也關不住，一枝紅色的杏花伸出牆來。
+- [「最是人間留不住，朱顏辭鏡花辭樹。」王國維〈蝶戀花〉](https://swaylia.com/wall/what-will-not-stay/)：人世間最留不住的，是鏡子裡年輕的臉，和樹上的花。
+- [「나 보기가 역겨워 가실 때에는 말없이 고이 보내 드리오리다」金素月〈杜鵑花〉](https://swaylia.com/wall/azaleas/)：如果厭倦了我而要離開，我會什麼都不說，好好地送你走。
+- [「眾裡尋他千百度，驀然回首，那人卻在，燈火闌珊處。」辛棄疾〈青玉案．元夕〉](https://swaylia.com/wall/where-the-lanterns-thin/)：在人群裡找了千百次，忽然一回頭，那個人就在燈火稀落的地方。
+- [「いのちなき砂のかなしさよさらさらと握れば指のあひだより落つ」石川啄木《一握之砂》](https://swaylia.com/wall/sand-through-fingers/)：沒有生命的沙，多麼悲傷。一握緊，就沙沙地從指縫間落下。
+- [「春眠不覺曉，處處聞啼鳥。」孟浩然〈春曉〉](https://swaylia.com/wall/spring-dawn/)：春天睡得沉，不知不覺天就亮了，到處都是鳥叫聲。
+- [「君不見黃河之水天上來，奔流到海不復回。」李白〈將進酒〉](https://swaylia.com/wall/river-from-the-sky/)：你沒看見嗎？黃河的水從天上來，奔流到大海，再也不回頭。
+- [「Vienne la nuit sonne l’heure, les jours s’en vont je demeure」阿波里奈爾〈米拉波橋〉](https://swaylia.com/wall/the-days-go-i-remain/)：夜晚來臨，鐘聲敲響，日子離去，我還留在這裡。
+- [「春蠶到死絲方盡，蠟炬成灰淚始乾。」李商隱〈無題〉](https://swaylia.com/wall/silkworm-and-candle/)：春蠶到死才吐完絲，蠟燭燒成灰，眼淚才流乾。
+- [「採菊東籬下，悠然見南山。」陶淵明〈飲酒〉](https://swaylia.com/wall/chrysanthemums-by-the-fence/)：在東邊的籬笆下採菊花，一抬頭，悠悠地看見了南山。
+- [「相看兩不厭，只有敬亭山。」李白〈獨坐敬亭山〉](https://swaylia.com/wall/never-tired-of-each-other/)：互相看著，怎麼看都不厭倦的，只有敬亭山了。
+- [「天行健，君子以自強不息。」《周易．乾卦．象傳》](https://swaylia.com/wall/heaven-keeps-moving/)：天的運行剛健不停，君子也該這樣，自己努力，永不停歇。
+- [「If you shed tears when you miss the sun, you also miss the stars.」泰戈爾《漂鳥集》第六首](https://swaylia.com/wall/you-also-miss-the-stars/)：如果因為錯過太陽而流淚，你也會錯過星星。
+- [「晚來天欲雪，能飲一杯無？」白居易〈問劉十九〉](https://swaylia.com/wall/a-cup-before-snow/)：傍晚了，看起來快下雪，要不要來喝一杯？
+- [「不知周之夢為胡蝶與，胡蝶之夢為周與？」莊子〈齊物論〉](https://swaylia.com/wall/butterfly-dream/)：不知道是莊周做夢變成了蝴蝶，還是蝴蝶做夢變成了莊周？
+- [「似此星辰非昨夜，為誰風露立中宵。」黃景仁〈綺懷〉](https://swaylia.com/wall/not-last-nights-stars/)：星星還是那些星星，卻已經不是昨晚。我在半夜的風露裡，是為了誰站著？
+- [「輕輕的我走了，正如我輕輕的來。」徐志摩〈再別康橋〉](https://swaylia.com/wall/quietly-i-leave/)：我輕輕地離開，就像當初輕輕地來。
+- [「We are all in the gutter, but some of us are looking at the stars.」王爾德《溫夫人的扇子》](https://swaylia.com/wall/looking-at-the-stars/)：我們都在陰溝裡，但有些人仰望著星星。
+- [「海日生殘夜，江春入舊年。」王灣〈次北固山下〉](https://swaylia.com/wall/spring-inside-the-old-year/)：夜還沒走完，海上的太陽就升起來了。舊的一年還沒過完，江上已經有春天。
+- [「此心安處是吾鄉。」蘇軾〈定風波．南海歸贈王定國侍人寓娘〉](https://swaylia.com/wall/home-is-where-the-heart-rests/)：讓這顆心安定的地方，就是我的家鄉。
+- [「月落烏啼霜滿天，江楓漁火對愁眠。」張繼〈楓橋夜泊〉](https://swaylia.com/wall/maple-bridge/)：月亮下山，烏鴉啼叫，寒霜滿天。江邊的楓樹與漁船燈火，陪著睡不著的人。
+- [「此情無計可消除，才下眉頭，卻上心頭。」李清照〈一剪梅〉](https://swaylia.com/wall/from-brow-to-heart/)：這份想念沒有辦法消除，才從眉頭放下，又湧上心頭。
+- [「Shall I compare thee to a summer’s day? Thou art more lovely and more temperate」莎士比亞〈十四行詩第十八首〉](https://swaylia.com/wall/a-summers-day/)：我該把你比作夏日嗎？你比夏日更可愛，也更溫和。
+- [「小樓一夜聽春雨，深巷明朝賣杏花。」陸游〈臨安春雨初霽〉](https://swaylia.com/wall/apricot-blossom-lane/)：在小樓上聽了一整夜的春雨，明天早上，巷子深處會有人叫賣杏花。
+- [「流光容易把人拋，紅了櫻桃，綠了芭蕉。」蔣捷〈一剪梅．舟過吳江〉](https://swaylia.com/wall/cherries-and-bananas/)：時光很容易就把人丟在後頭，櫻桃紅了，芭蕉也綠了。
+- [「Caminante, no hay camino, se hace camino al andar.」安東尼奧．馬查多《卡斯提亞的原野》](https://swaylia.com/wall/the-road-is-made-by-walking/)：走路的人啊，本來沒有路，路是走出來的。
+- [「青青子衿，悠悠我心。」《詩經．鄭風．子衿》](https://swaylia.com/wall/blue-is-your-collar/)：你那青色的衣領，我心裡長長的牽掛。
+- [「菜の花や月は東に日は西に」與謝蕪村《蕪村句集》](https://swaylia.com/wall/moon-east-sun-west/)：一片油菜花，月亮在東邊，太陽在西邊。
+- [「水光瀲灩晴方好，山色空濛雨亦奇。」蘇軾〈飲湖上初晴後雨〉](https://swaylia.com/wall/west-lake/)：晴天時水面波光閃動，正好看。下雨時山色迷濛，也很特別。
+- [「落紅不是無情物，化作春泥更護花。」龔自珍〈己亥雜詩〉](https://swaylia.com/wall/spring-mud/)：落下的花不是沒有感情，化成春天的泥土，還要護著新的花。
+- [「Water, water, every where, nor any drop to drink.」柯立芝〈古舟子詠〉](https://swaylia.com/wall/water-water-every-where/)：到處都是水，卻沒有一滴能喝。
+- [「願君多采擷，此物最相思。」王維〈相思〉](https://swaylia.com/wall/red-beans/)：希望你多摘一些，紅豆最能代表想念。
+- [「學而不思則罔，思而不學則殆。」《論語．為政》](https://swaylia.com/wall/learn-and-think/)：只讀書不思考，會越學越迷糊。只空想不讀書，就危險了。
+- [「兩岸猿聲啼不住，輕舟已過萬重山。」李白〈早發白帝城〉](https://swaylia.com/wall/past-ten-thousand-mountains/)：兩岸的猿猴還在叫個不停，小船已經越過了千萬座山。
+- [「千磨萬擊還堅勁，任爾東西南北風。」鄭燮〈竹石〉](https://swaylia.com/wall/bamboo-in-the-rock/)：經過千萬次的磨難打擊還是堅韌，隨便你颳哪個方向的風。
+- [「It’s no use going back to yesterday, because I was a different person then.」路易斯．卡洛爾《愛麗絲夢遊仙境》](https://swaylia.com/wall/a-different-person-then/)：回到昨天也沒有用，因為那時候的我，是另一個人。
+- [「落霞與孤鶩齊飛，秋水共長天一色。」王勃〈滕王閣序〉](https://swaylia.com/wall/water-and-sky-one-color/)：晚霞和一隻野鴨一起飛，秋天的江水和長空同一個顏色。
+- [「大音希聲，大象無形。」老子《道德經》第四十一章](https://swaylia.com/wall/great-music/)：最大的聲音，聽起來沒有聲音。最大的形象，看起來沒有形狀。
+- [「人閒桂花落，夜靜春山空。」王維〈鳥鳴澗〉](https://swaylia.com/wall/osmanthus-falls/)：人閒下來，才察覺桂花在落。夜深了，春天的山裡空空的。
+- [「人生若只如初見，何事秋風悲畫扇。」納蘭性德〈木蘭花令．擬古決絕詞〉](https://swaylia.com/wall/as-when-we-first-met/)：人生如果都能像第一次見面那樣，又怎麼會有秋風裡被丟下的扇子。
+- [「If Winter comes, can Spring be far behind?」雪萊〈西風頌〉](https://swaylia.com/wall/if-winter-comes/)：如果冬天來了，春天還會遠嗎？
+- [「不知細葉誰裁出，二月春風似剪刀。」賀知章〈詠柳〉](https://swaylia.com/wall/scissors-of-the-wind/)：這些細細的柳葉是誰裁出來的？二月的春風就像剪刀。
+- [「前不見古人，後不見來者。」陳子昂〈登幽州臺歌〉](https://swaylia.com/wall/before-me-after-me/)：往前看，見不到古人。往後看，也見不到後來的人。
+
+## Posts made with Swaylia
+
+- [“慢慢來，比較快。” · Editorial style, Post 4:5 | Swaylia](https://swaylia.com/en/posts/starter-quote/)
+- [“週末 選物市集” · Statement style, Story 9:16 | Swaylia](https://swaylia.com/en/posts/starter-event/)
+- [“今天也有 好好生活。” · Minimal style, Post 4:5 | Swaylia](https://swaylia.com/en/posts/starter-diary/)
+- [“夜行 城市” · Future Glow style, Story 9:16 | Swaylia](https://swaylia.com/en/posts/starter-night/)
+- [“我們讀書，是為了知道自己並不孤單。每一頁都像一封寄給未來的信，等待某個夜晚被拆開。” · Editorial style, Square 1:1 | Swaylia](https://swaylia.com/en/posts/starter-reading/)
+- [“新品上市 限時 7 折” · Statement style, Square 1:1 | Swaylia](https://swaylia.com/en/posts/starter-launch/)
+- [“手作 日常” · Craft Print style, Post 4:5 | Swaylia](https://swaylia.com/en/posts/starter-handmade/)
+- [“凡不能毀滅我的，必使我強大。” · Statement style, Post 4:5 | Swaylia](https://swaylia.com/en/posts/quote-stronger/)
+- [“謝謝你，來過我的生活。” · Editorial style, Post 4:5 | Swaylia](https://swaylia.com/en/posts/starter-thanks/)
+- [“LEVEL UP 升級中” · Retro Pixel style, Square 1:1 | Swaylia](https://swaylia.com/en/posts/starter-arcade/)
+- [“生日快樂！” · Playful style, Square 1:1 | Swaylia](https://swaylia.com/en/posts/starter-birthday/)
+- [“오늘도 천천히, 그래도 앞으로” · Craft Print style, Square 1:1 | Swaylia](https://swaylia.com/en/posts/quote-forward/)
+- [“خطوة صغيرة كل يوم” · Editorial style, Story 9:16 | Swaylia](https://swaylia.com/en/posts/quote-small-step/)
+
+## Optional
+
+- [简体中文](https://swaylia.com/zh-hans/)
+- [日本語](https://swaylia.com/ja/)
+- [한국어](https://swaylia.com/ko/)
+- [Deutsch](https://swaylia.com/de/)
+- [Français](https://swaylia.com/fr/)
+- [Italiano](https://swaylia.com/it/)
+- [Español (España)](https://swaylia.com/es/)
+- [Español (Latinoamérica)](https://swaylia.com/es-419/)
+- [Català](https://swaylia.com/ca/)
+- [Português (Brasil)](https://swaylia.com/pt-br/)
+- [Português (Portugal)](https://swaylia.com/pt-pt/)
+- [Nederlands](https://swaylia.com/nl/)
+- [Dansk](https://swaylia.com/da/)
+- [Svenska](https://swaylia.com/sv/)
+- [Norsk bokmål](https://swaylia.com/nb/)
+- [Suomi](https://swaylia.com/fi/)
+- [Polski](https://swaylia.com/pl/)
+- [Čeština](https://swaylia.com/cs/)
+- [Slovenčina](https://swaylia.com/sk/)
+- [Hrvatski](https://swaylia.com/hr/)
+- [Slovenščina](https://swaylia.com/sl/)
+- [Magyar](https://swaylia.com/hu/)
+- [Română](https://swaylia.com/ro/)
+- [Türkçe](https://swaylia.com/tr/)
+- [Ελληνικά](https://swaylia.com/el/)
+- [Русский](https://swaylia.com/ru/)
+- [Українська](https://swaylia.com/uk/)
+- [العربية](https://swaylia.com/ar/)
+- [עברית](https://swaylia.com/he/)
+- [اردو](https://swaylia.com/ur/)
+- [हिन्दी](https://swaylia.com/hi/)
+- [मराठी](https://swaylia.com/mr/)
+- [বাংলা](https://swaylia.com/bn/)
+- [ગુજરાતી](https://swaylia.com/gu/)
+- [ਪੰਜਾਬੀ](https://swaylia.com/pa/)
+- [ଓଡ଼ିଆ](https://swaylia.com/or/)
+- [தமிழ்](https://swaylia.com/ta/)
+- [తెలుగు](https://swaylia.com/te/)
+- [ಕನ್ನಡ](https://swaylia.com/kn/)
+- [മലയാളം](https://swaylia.com/ml/)
+- [ไทย](https://swaylia.com/th/)
+- [Tiếng Việt](https://swaylia.com/vi/)
+- [Bahasa Indonesia](https://swaylia.com/id/)
+- [Bahasa Melayu](https://swaylia.com/ms/)
