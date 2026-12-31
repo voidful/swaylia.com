@@ -5565,6 +5565,11 @@
     <image:image><image:loc>https://swaylia.com/assets/wall/a-river-of-sorrow.f57fb4477b.jpg</image:loc></image:image>
   </url>
   <url>
+    <loc>https://swaylia.com/feed/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <image:image><image:loc>https://swaylia.com/assets/wall/wall-zh-hant-card.83825f73eb.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://swaylia.com/privacy/</loc>
     <lastmod>2027-01-01</lastmod>
   </url>
