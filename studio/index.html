@@ -3,6 +3,39 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <script>
+      // A sentence handed over in the address (src/said.js) leaves it here, before anything
+      // else can read it. Keep this the first script on the page, ahead of analytics.
+      const takeSaid = () => {
+        if (!location.hash.startsWith("#say=")) return false;
+        window.__said = location.hash.slice(1);
+        history.replaceState(null, "", location.pathname + location.search);
+        return true;
+      };
+      takeSaid();
+      addEventListener("popstate", () => takeSaid() && dispatchEvent(new Event("said")));
+    </script>
+    <script>
+      // Google Analytics 4, set up as on the rest of the site (website/templates/analytics.html.j2):
+      // only on swaylia.com itself, no ads, and no cookies in the EEA, the UK and Switzerland.
+      // It gets the address without its "#" part, and never what is written on a card.
+      if (location.hostname === "swaylia.com") {
+        window.dataLayer = window.dataLayer || [];
+        window.gtag = function () { dataLayer.push(arguments); };
+        const noAds = { ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied" };
+        gtag("consent", "default", { ...noAds, analytics_storage: "denied", region: ["AT", "BE", "BG", "HR", "CY", "CZ", "DK", "EE", "FI", "FR", "DE", "GR", "HU", "IE", "IT", "LV", "LT", "LU", "MT", "NL", "PL", "PT", "RO", "SK", "SI", "ES", "SE", "IS", "LI", "NO", "GB", "CH"] });
+        gtag("consent", "default", { ...noAds, analytics_storage: "granted" });
+        gtag("js", new Date());
+        gtag("config", "G-WYKJBY35LP", {
+          allow_google_signals: false, allow_ad_personalization_signals: false,
+          page_location: location.origin + location.pathname + location.search,
+        });
+        const tag = document.createElement("script");
+        tag.async = true;
+        tag.src = "https://www.googletagmanager.com/gtag/js?id=G-WYKJBY35LP";
+        document.head.append(tag);
+      }
+    </script>
     <meta name="theme-color" content="#ede5d4" />
     <!-- Safari on iPhone/iPad shows the native "Open / Get" banner for 語漪 Swaylia -->
     <meta name="apple-itunes-app" content="app-id=6818956919" />
@@ -35,7 +68,7 @@
          effects use (DotGothic16, LXGW WenKai TC, Caveat) come with the effect chunk -->
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Michroma&family=Noto+Serif+TC:wght@200..900&family=Noto+Sans+TC:wght@100..900&display=swap" media="print" onload="this.media='all'">
     <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Michroma&family=Noto+Serif+TC:wght@200..900&family=Noto+Sans+TC:wght@100..900&display=swap"></noscript>
-    <script type="module" crossorigin src="/studio/assets/index-DiN0QpEE.js"></script>
+    <script type="module" crossorigin src="/studio/assets/index-CIJ_GP-n.js"></script>
     <link rel="stylesheet" crossorigin href="/studio/assets/index-BuFe_ekq.css">
   </head>
   <body>
