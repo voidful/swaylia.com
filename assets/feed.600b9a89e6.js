@@ -82,9 +82,14 @@
     const { readPost, Poster, loadFonts, webPost, writePost } = parts;
     const made = await readPost(post.payload || await writePost(webPost(post)));
     if (!box.isConnected || turn !== box.turn) return null;
-    const poster = new Poster(made, box);
+    // The place is 4:5; a post of another shape stands in the middle of it, whole.
+    const frame = el("div", { className: "frame" });
+    const poster = new Poster(made, frame);
+    const room = Math.round(box.clientWidth) || 300;
+    box.style.background = frame.style.background;
+    box.replaceChildren(frame);
     poster.quality = 0.8;
-    poster.resize(Math.round(box.clientWidth) || 300);
+    poster.resize(Math.round(Math.min(room, room * 1.25 * poster.aspect)));
     poster.render(time);
     loadFonts(made, made.layers.filter((l) => l.style).map((l) => l.style)).then(() => box.poster === poster && poster.fontsChanged());
     return (box.poster = poster);

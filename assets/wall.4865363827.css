@@ -138,6 +138,11 @@ a.front { cursor: pointer; }
 .one-copy h2 ~ p, .one-copy .credit ~ p { margin: 0 0 10px; font-size: 18px; color: var(--ink-soft); }
 .one-copy .credit + p { margin-top: 24px; }
 .one-copy .whole { font-family: var(--serif-fallback); font-size: 19px; line-height: 2; color: var(--ink); }
+.by-line { margin: 0; }
+.by-line > div { padding: 12px 0; border-bottom: 1px solid var(--line); }
+.by-line > div:last-child { border-bottom: 0; }
+.by-line dt { font: 500 19px/1.7 var(--serif-fallback); color: var(--ink); }
+.by-line dd { margin: 2px 0 0; font-size: 17px; line-height: 1.7; color: var(--ink-soft); }
 .facts { margin: 32px 0; border-top: 1px solid var(--line); }
 .facts > div { display: grid; grid-template-columns: 7em minmax(0, 1fr); gap: 16px; padding: 11px 0; border-bottom: 1px solid var(--line); }
 .facts dt { color: var(--muted); }
